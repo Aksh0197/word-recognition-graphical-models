@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.cache/
+.mplconfig/
+tmp_runs/
+third_party/
